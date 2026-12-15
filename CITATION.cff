@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the paper (preferred-citation) and, if you wish, this package."
+title: "The GenAI Spike: data and code"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-15
+license:
+  - CC-BY-4.0
+  - MIT
+authors:
+  - family-names: Teixeira
+    given-names: Tiago
+    orcid: "https://orcid.org/0009-0000-6005-6792"
+    affiliation: Unparallel Innovation
+repository-code: "https://github.com/tteixeira/genai-spike-horizon-europe"
+url: "https://tteixeira.github.io/genai-spike-horizon-europe"
+keywords:
+  - Horizon Europe
+  - research funding
+  - generative AI
+  - proposal submissions
+  - success rates
+preferred-citation:
+  type: conference-paper
+  title: "The GenAI Spike: Proposal Submission Trends and Competition in Horizon Europe (2021–2026)"
+  authors:
+    - family-names: Teixeira
+      given-names: Tiago
+      orcid: "https://orcid.org/0009-0000-6005-6792"
+      affiliation: Unparallel Innovation
+    - family-names: Pinto Soares
+      given-names: Salviano
+      orcid: "https://orcid.org/0000-0001-5862-5706"
+      affiliation: "Engineering Department, UTAD"
+    - family-names: Maló
+      given-names: Pedro
+      orcid: "https://orcid.org/0000-0001-6171-7345"
+      affiliation: "DEE, FCT-UNL"
+    - family-names: Soldatos
+      given-names: John
+      orcid: "https://orcid.org/0000-0002-6668-3911"
+      affiliation: University of Glasgow
+    - family-names: Almeida
+      given-names: Bruno
+      orcid: "https://orcid.org/0009-0001-0535-994X"
+      affiliation: Unparallel Innovation
+    - family-names: Mateus
+      given-names: Márcio
+      orcid: "https://orcid.org/0009-0007-9740-582X"
+      affiliation: Unparallel Innovation
+  collection-title: "2026 22nd International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT)"
+  publisher:
+    name: IEEE
+  year: 2026
+  start: 1014
+  end: 1021
+  doi: 10.1109/DCOSS-IoT69657.2026.00157

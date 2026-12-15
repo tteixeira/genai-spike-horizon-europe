@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.quarto/
+.pytest_cache/
+index_files/
+*.ipynb_checkpoints

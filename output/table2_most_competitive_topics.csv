@@ -1,0 +1,21 @@
+rank,topic_id,title,action_type,deadline_date,proposals_submitted,era
+1,HORIZON-CL4-2022-RESILIENCE-01-26,'Innovate to transform' support for SME's sustainability transition (CSA),CSA,2022-03-30,329,Pre-GPT
+2,HORIZON-WIDERA-2025-01-ACCESS-01,European Excellence Initiative (EEI),CSA,2025-11-20,284,GenAI
+3,HORIZON-CL4-2025-04-HUMAN-08,GenAI for Africa,RIA,2025-10-02,214,GenAI
+4,HORIZON-CL5-2026-04-Two-Stage-D3-02,Next generation of renewable energy technologies,RIA,2026-03-31,211,GenAI
+5,HORIZON-HLTH-2024-STAYHLTH-01-05-two-stage,Personalised prevention of non-communicable diseases - addressing areas of unmet needs using multiple data sources,RIA,2023-09-19,208,Early
+6,HORIZON-CL4-2026-02-DIGITAL-EMERGING-51-two-stage,"AI improved advanced manufacturing and production processes in factories (RIA) (Made in Europe and AI, Data and Robotics partnerships)",RIA,2026-03-17,191,GenAI
+7,HORIZON-HLTH-2025-03-DISEASE-02-two-stage,"Advancing innovative interventions for mental, behavioural and neurodevelopmental disorders",RIA,2025-09-16,190,GenAI
+8,HORIZON-CL2-2025-02-HERITAGE-02-two-stage,Innovative approaches to intangible cultural heritage for societal resilience,RIA,2025-09-16,161,GenAI
+9,HORIZON-HLTH-2025-01-DISEASE-06,Implementation research addressing strategies to strengthen health systems for equitable high-quality care and health outcomes in the context of non-communicable diseases (GACD),RIA,2025-09-16,158,GenAI
+10,HORIZON-HLTH-2025-03-IND-03-two-stage,Facilitating the conduct of multinational clinical studies of orphan devices and/or of highly innovative (“breakthrough”) devices,RIA,2025-09-16,155,GenAI
+11,HORIZON-CL4-2022-RESILIENCE-01-21,Leveraging standardisation in Digital Technologies (CSA),CSA,2022-03-30,153,Pre-GPT
+12,HORIZON-EIE-2026-01-CONNECT-02,Expanding Investment Ecosystems,CSA,2026-01-20,133,GenAI
+13,HORIZON-CL4-2024-HUMAN-03-02,Explainable and Robust AI (AI Data and Robotics Partnership) (RIA),RIA,2024-09-18,131,GenAI
+14,HORIZON-HLTH-2024-STAYHLTH-01-02-two-stage,Towards a holistic support to children and adolescents’ health and care provisions in an increasingly digital society,RIA,2023-09-19,129,Early
+15,HORIZON-HLTH-2025-03-STAYHLTH-01-two-stage,Improving the quality of life of persons with intellectual disabilities and their families,RIA,2025-09-16,128,GenAI
+16,HORIZON-CL5-2024-D3-02-02,Development of next generation synthetic renewable fuel technologies,RIA,2025-02-04,120,GenAI
+17,HORIZON-HLTH-2025-03-ENVHLTH-02-two-stage,Advancing knowledge on the impacts of micro- and nanoplastics on human health,RIA,2025-09-16,120,GenAI
+18,HORIZON-HLTH-2025-01-CARE-01,End user-driven application of Generative Artificial Intelligence models in healthcare (GenAI4EU),RIA,2025-09-16,118,GenAI
+19,HORIZON-CL5-2026-02-D3-24,New CO2 capture technologies,RIA,2026-02-17,118,GenAI
+20,HORIZON-EIE-2024-CONNECT-01-02,Startup Europe,CSA,2024-04-25,117,GenAI
