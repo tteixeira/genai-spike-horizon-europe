@@ -2281,7 +2281,7 @@ var requirejs,require,define;(function(global,setTimeout){var req,s,head,baseEle
 </blockquote>
 <p>It rebuilds the tables and figures of the paper from public European Commission data. The data, the code and the licence are in the <a href="https://github.com/tteixeira/genai-spike-horizon-europe">GitHub repository</a>. Data and text are under CC BY 4.0, code under MIT.</p>
 <p>The figures below are drawn from the same data as the paper’s text and tables. Figures 1, 2 and 4 of the published version were drawn from an earlier aggregation of the same data, so some plotted values differ slightly; the repository README lists the differences.</p>
-<div id="63c9f805" class="cell" data-execution_count="1">
+<div id="d03686ce" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> inspect</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> sys</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> pathlib <span class="im">import</span> Path</span>
@@ -2301,11 +2301,11 @@ var requirejs,require,define;(function(global,setTimeout){var req,s,head,baseEle
 </div>
 <section id="data" class="level2">
 <h2 class="anchored" data-anchor-id="data">Data</h2>
-<p>The topic data come from the EU Funding &amp; Tenders Portal, extracted on 11 April 2026: 2,868 closed Horizon Europe topics, of which 2,136 are RIA, IA or CSA and 1,508 have proposal data. Call-level statistics (646 Horizon Europe calls, 930 Horizon 2020 calls) date from 31 March 2026. Column definitions are in <code>data/README.md</code>.</p>
+<p>The topic data come from the EU Funding &amp; Tenders Portal, extracted on 11 April 2026: 2,868 closed Horizon Europe topics, of which 2,136 are RIA, IA or CSA and 1,508 have proposal data. Call-level statistics (646 Horizon Europe calls, 930 Horizon 2020 calls) date from 31 March 2026. These are frozen snapshots: topics still open on 11 April 2026 are left out even if they have closed since, and results published after these dates are not included, so newer Portal data give different numbers. Column definitions are in <code>data/README.md</code>.</p>
 </section>
 <section id="table-i-annual-distribution-of-topics-with-proposal-data" class="level2">
 <h2 class="anchored" data-anchor-id="table-i-annual-distribution-of-topics-with-proposal-data">Table I: annual distribution of topics with proposal data</h2>
-<div id="95be5489" class="cell" data-execution_count="2">
+<div id="f66c02f1" class="cell" data-execution_count="2">
 <details class="code-fold">
 <summary>Show code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>gs.competition_by_year(topics).<span class="bu">round</span>(<span class="dv">1</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -2426,7 +2426,7 @@ var requirejs,require,define;(function(global,setTimeout){var req,s,head,baseEle
 </section>
 <section id="fig.-2-the-distribution-is-widening" class="level2">
 <h2 class="anchored" data-anchor-id="fig.-2-the-distribution-is-widening">Fig. 2: the distribution is widening</h2>
-<div id="7042f636" class="cell" data-execution_count="4">
+<div id="daeb1169" class="cell" data-execution_count="4">
 <details class="code-fold">
 <summary>Show code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>gs.percentiles_by_year(topics).<span class="bu">round</span>(<span class="dv">1</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -2539,7 +2539,7 @@ var requirejs,require,define;(function(global,setTimeout){var req,s,head,baseEle
 </section>
 <section id="fig.-3-the-trend-holds-across-action-types" class="level2">
 <h2 class="anchored" data-anchor-id="fig.-3-the-trend-holds-across-action-types">Fig. 3: the trend holds across action types</h2>
-<div id="bc080039" class="cell" data-execution_count="6">
+<div id="fb37aba8" class="cell" data-execution_count="6">
 <details class="code-fold">
 <summary>Show code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>gs.by_action_type(topics).loc[<span class="dv">2021</span>:<span class="dv">2025</span>].<span class="bu">round</span>(<span class="dv">1</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -2732,7 +2732,7 @@ var requirejs,require,define;(function(global,setTimeout){var req,s,head,baseEle
 <section id="fig.-4-success-rates-and-oversubscription" class="level2">
 <h2 class="anchored" data-anchor-id="fig.-4-success-rates-and-oversubscription">Fig. 4: success rates and oversubscription</h2>
 <p>The funded-project count of each topic is the first available of: proposals retained for funding (Portal), signed grants in CORDIS, and the indicative number of grants.</p>
-<div id="fd9db144" class="cell" data-execution_count="8">
+<div id="7bc27a8b" class="cell" data-execution_count="8">
 <details class="code-fold">
 <summary>Show code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>gs.success_by_year(topics).<span class="bu">round</span>(<span class="dv">1</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -2824,7 +2824,7 @@ var requirejs,require,define;(function(global,setTimeout){var req,s,head,baseEle
 </div>
 </div>
 <p>Sensitivity check on Tier-1 topics only:</p>
-<div id="e2e71ace" class="cell" data-execution_count="9">
+<div id="3d96e6d3" class="cell" data-execution_count="9">
 <details class="code-fold">
 <summary>Show code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>gs.tier1_sensitivity(topics).loc[<span class="dv">2024</span>:<span class="dv">2025</span>].<span class="bu">round</span>(<span class="dv">1</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -2872,7 +2872,7 @@ var requirejs,require,define;(function(global,setTimeout){var req,s,head,baseEle
 </div>
 </div>
 <p>Programme-level success rate over all Horizon Europe calls:</p>
-<div id="090f2fc7" class="cell" data-execution_count="10">
+<div id="48172445" class="cell" data-execution_count="10">
 <details class="code-fold">
 <summary>Show code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>gs.call_level_summary(calls_he)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -2920,7 +2920,7 @@ var requirejs,require,define;(function(global,setTimeout){var req,s,head,baseEle
 </section>
 <section id="table-ii-the-most-competitive-topics" class="level2">
 <h2 class="anchored" data-anchor-id="table-ii-the-most-competitive-topics">Table II: the most competitive topics</h2>
-<div id="d998211e" class="cell" data-execution_count="12">
+<div id="44078894" class="cell" data-execution_count="12">
 <details class="code-fold">
 <summary>Show code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>gs.most_competitive(topics, <span class="dv">20</span>)[</span>
@@ -3133,7 +3133,7 @@ var requirejs,require,define;(function(global,setTimeout){var req,s,head,baseEle
 </section>
 <section id="fig.-5-the-horizon-2020-comparator" class="level2">
 <h2 class="anchored" data-anchor-id="fig.-5-the-horizon-2020-comparator">Fig. 5: the Horizon 2020 comparator</h2>
-<div id="98cc76f5" class="cell" data-execution_count="13">
+<div id="2330a917" class="cell" data-execution_count="13">
 <details class="code-fold">
 <summary>Show code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>gs.h2020_medians(calls_h2020)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -3187,7 +3187,7 @@ var requirejs,require,define;(function(global,setTimeout){var req,s,head,baseEle
 </div>
 </div>
 </div>
-<div id="f475858d" class="cell" data-execution_count="14">
+<div id="b84fad99" class="cell" data-execution_count="14">
 <details class="code-fold">
 <summary>Show code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>gs.call_level_summary(calls_h2020)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>

@@ -8,6 +8,10 @@ The paper looks at proposals submitted per topic in Horizon Europe from 2021 to 
 
 This repository rebuilds every number in the paper's text and tables from public European Commission data. The page at [tteixeira.github.io/genai-spike-horizon-europe](https://tteixeira.github.io/genai-spike-horizon-europe) shows each figure next to the code that draws it.
 
+## Data snapshot
+
+The data are frozen copies, not live data. The topic workbook reflects the Funding & Tenders Portal on 11 April 2026 (saved on 17 April 2026); the call-level files are dated 31 March 2026. Topics listed as open in the workbook's `Open Topics` sheet were open on 11 April 2026, and many have closed since; the paper uses only the `Closed Topics` sheet. Results published on the Portal after these dates are not included, so running the code on newer data gives different numbers. Dates for each file are in `data/README.md`.
+
 ## How to cite
 
 Please cite the paper above. To cite this package as well, see `CITATION.cff`.

@@ -46,7 +46,7 @@ def show_source(function):
 
 ## Data
 
-The topic data come from the EU Funding & Tenders Portal, extracted on 11 April 2026: 2,868 closed Horizon Europe topics, of which `{python} f"{len(gs.ria_ia_csa(topics)):,}"` are RIA, IA or CSA and `{python} f"{len(gs.with_proposal_data(topics)):,}"` have proposal data. Call-level statistics (`{python} len(calls_he)` Horizon Europe calls, `{python} len(calls_h2020)` Horizon 2020 calls) date from 31 March 2026. Column definitions are in `data/README.md`.
+The topic data come from the EU Funding & Tenders Portal, extracted on 11 April 2026: 2,868 closed Horizon Europe topics, of which `{python} f"{len(gs.ria_ia_csa(topics)):,}"` are RIA, IA or CSA and `{python} f"{len(gs.with_proposal_data(topics)):,}"` have proposal data. Call-level statistics (`{python} len(calls_he)` Horizon Europe calls, `{python} len(calls_h2020)` Horizon 2020 calls) date from 31 March 2026. These are frozen snapshots: topics still open on 11 April 2026 are left out even if they have closed since, and results published after these dates are not included, so newer Portal data give different numbers. Column definitions are in `data/README.md`.
 
 ## Table I: annual distribution of topics with proposal data
 
