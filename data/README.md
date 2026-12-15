@@ -14,7 +14,7 @@ All data are public snapshots taken on the dates in the table below; they are no
 
 ## `he_topics.csv`
 
-One row per closed Horizon Europe topic (2,868 topics, all action types). The empty row and the summary row at the end of the source sheet are left out.
+One row per closed Horizon Europe topic, all action types. The empty row and the summary row at the end of the source sheet are left out.
 
 | Column | Meaning |
 |---|---|

@@ -54,7 +54,7 @@ To rebuild the web page: `quarto render index.qmd` from the repository root (Qua
 
 ## Notes on reproduction
 
-The code reproduces the numbers in the paper's text and tables (see `tests/test_paper_numbers.py`). The figures in `output/` are redrawn from the same data as Table I, so some values plotted in Figures 1, 2 and 4 differ from the published version. Counts follow the source files: 2,868 closed topics and 646 Horizon Europe calls (the call file also has a totals row).
+The code reproduces the numbers in the paper's text and tables (see `tests/test_paper_numbers.py`). The figures in `output/` are redrawn from the same data as Table I, so some values plotted in Figures 1, 2 and 4 differ from the published version. The Horizon Europe call-level file has 646 calls plus a totals row.
 
 ## Licence
 
