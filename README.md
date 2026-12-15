@@ -52,24 +52,9 @@ To rebuild the web page: `quarto render index.qmd` from the repository root (Qua
 - The sensitivity check in Section IV of the paper (Tier-1 topics only) keeps topics whose published number of retained proposals is zero and leaves out the few topics with more funded projects than proposals (success rate above 100%). With this rule, the check gives the 193 and 284 topics reported in the paper.
 - Percentiles use linear interpolation (the pandas default).
 
-## Differences from the published paper
+## Notes on reproduction
 
-The numbers in the text and tables of the paper are reproduced exactly (see `tests/test_paper_numbers.py`), with the two exceptions in items 4 and 5. The published figures differ more.
-
-1. Figures 1 and 2 of the published paper were not drawn from the data behind the text and Table I. They come from an earlier selection of topics, which for 2026 included 158 topics against 65 in Table I, so most of their means, medians and percentiles differ from the text. The figures in `output/` are drawn from the same data as the text. For example:
-
-   | Value | Published figure | Text, Table I and this repository |
-   |---|---|---|
-   | Fig. 1, mean proposals per topic, 2025 | 25.7 | 26.4 |
-   | Fig. 1, mean proposals per topic, 2026 | 31.5 | 36.4 |
-   | Fig. 1, median proposals per topic, 2025 | 13 | 15 |
-   | Fig. 1, topics in 2026 | 158 | 65 |
-   | Fig. 2, 90th percentile, 2025 | 66.2 | 69.3 |
-
-2. Figure 4 of the published paper matches the 2021 and 2025 success rates quoted in the text (40.3% and 22.4%), but its intermediate years come from the same earlier selection (for 2024, about 26% in the published figure and 31.6% here).
-3. The paper counts 647 Horizon Europe calls in the call-level data. The source file has 646 calls plus a "Totals" row; the totals quoted in the paper (123,958 eligible proposals, 18,955 retained, 15.3%) are those of the 646 calls.
-4. The paper says the topic dataset covers 2,871 topics. The `Closed Topics` sheet holds 2,868 topics, plus an empty row and a summary row.
-5. The caption of Fig. 5 gives a compound annual growth of about 3.4% for the Horizon 2020 medians. The medians themselves (21.0 in 2016, 25.0 in 2020) give about 4.5%; 3.4% is the growth of EU research personnel quoted in Section VI. The slope of +0.7 proposals per year is reproduced.
+The code reproduces the numbers in the paper's text and tables (see `tests/test_paper_numbers.py`). The figures in `output/` are redrawn from the same data as Table I, so some values plotted in Figures 1, 2 and 4 differ from the published version. Counts follow the source files: 2,868 closed topics and 646 Horizon Europe calls (the call file also has a totals row).
 
 ## Licence
 

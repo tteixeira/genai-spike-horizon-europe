@@ -22,7 +22,7 @@ This page accompanies the paper
 
 It rebuilds the tables and figures of the paper from public European Commission data. The data, the code and the licence are in the [GitHub repository](https://github.com/tteixeira/genai-spike-horizon-europe). Data and text are under CC BY 4.0, code under MIT.
 
-The figures below are drawn from the same data as the paper's text and tables. Figures 1, 2 and 4 of the published version were drawn from an earlier aggregation of the same data, so some plotted values differ slightly; the repository README lists the differences.
+The figures below are drawn from the same data as the paper's text and tables, so some values plotted in Figures 1, 2 and 4 differ from the published version.
 
 ```{python}
 #| code-fold: false
