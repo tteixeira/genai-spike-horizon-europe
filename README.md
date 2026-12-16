@@ -4,6 +4,8 @@ Data, code and figures for the paper
 
 > T. Teixeira, S. Pinto Soares, P. Maló, J. Soldatos, B. Almeida and M. Mateus, "The GenAI Spike: Proposal Submission Trends and Competition in Horizon Europe (2021–2026)," *2026 22nd International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT)*, pp. 1014–1021, 2026. DOI: [10.1109/DCOSS-IoT69657.2026.00157](https://doi.org/10.1109/DCOSS-IoT69657.2026.00157)
 
+The accepted version is free to read at [tteixeira.github.io/genai-spike](https://tteixeira.github.io/genai-spike/).
+
 The paper looks at proposals submitted per topic in Horizon Europe from 2021 to early 2026. Mean proposals per topic rose from 11.2 in 2021 to 26.4 in 2025, the 90th percentile from 24.0 to 69.3, and the mean topic-level success rate fell from 40.3% to 22.4%. Horizon 2020 shows no comparable change.
 
 This repository rebuilds every number in the paper's text and tables from public European Commission data. The page at [tteixeira.github.io/genai-spike-horizon-europe](https://tteixeira.github.io/genai-spike-horizon-europe) shows each figure next to the code that draws it.
