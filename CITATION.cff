@@ -3,6 +3,7 @@ message: "If you use these data or code, please cite the paper (preferred-citati
 title: "The GenAI Spike: data and code"
 type: dataset
 version: 1.0.0
+doi: 10.5281/zenodo.25280447
 date-released: 2026-12-16
 license:
   - CC-BY-4.0

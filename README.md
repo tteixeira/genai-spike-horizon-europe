@@ -14,7 +14,11 @@ The data are frozen copies, not live data. The topic workbook reflects the Fundi
 
 ## How to cite
 
-Please cite the paper above. To cite this package as well, see `CITATION.cff`.
+Please cite the paper above. To cite this package as well:
+
+> T. Teixeira, "The GenAI Spike: data and code," Zenodo, 2026. DOI: [10.5281/zenodo.25280447](https://doi.org/10.5281/zenodo.25280447)
+
+This DOI always leads to the latest version. Version 1.0.0 is [10.5281/zenodo.25280448](https://doi.org/10.5281/zenodo.25280448).
 
 ## Contents
 
