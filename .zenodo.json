@@ -1,7 +1,7 @@
 {
   "title": "The GenAI Spike: data and code",
   "upload_type": "dataset",
-  "description": "<p>Data and code behind the tables and figures of the paper \"The GenAI Spike: Proposal Submission Trends and Competition in Horizon Europe (2021–2026)\" (DCOSS-IoT 2026). It holds proposal counts and funding results per Horizon Europe topic, call-level evaluation statistics for Horizon Europe and Horizon 2020, and the Python code that computes the paper's results from them.</p><p>The data are frozen snapshots of public European Commission sources: the Funding &amp; Tenders Portal on 11 April 2026 and call-level files dated 31 March 2026.</p><p>Data and text are under CC BY 4.0; the code is under the MIT licence.</p>",
+  "description": "<p>Data and code that reproduce the numbers in the text and tables of the paper \"The GenAI Spike: Proposal Submission Trends and Competition in Horizon Europe (2021–2026)\" (DCOSS-IoT 2026), with the figures redrawn from the same data. It holds proposal counts and funding results per Horizon Europe topic, call-level evaluation statistics for Horizon Europe and Horizon 2020, and the Python code that computes the paper's results from them.</p><p>The data are frozen snapshots of public European Commission sources: the Funding &amp; Tenders Portal on 11 April 2026 and call-level files dated 31 March 2026.</p><p>Data and text are under CC BY 4.0; the code is under the MIT licence.</p>",
   "creators": [
     {
       "name": "Teixeira, Tiago",
