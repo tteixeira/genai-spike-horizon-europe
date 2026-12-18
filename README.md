@@ -14,6 +14,10 @@ This repository rebuilds every number in the paper's text and tables from public
 
 The data are frozen copies, not live data. The topic workbook reflects the Funding & Tenders Portal on 11 April 2026 (saved on 17 April 2026); the call-level files are dated 31 March 2026. Topics listed as open in the workbook's `Open Topics` sheet were open on 11 April 2026, and many have closed since; the paper uses only the `Closed Topics` sheet. Results published on the Portal after these dates are not included, so running the code on newer data gives different numbers. Dates for each file are in `data/README.md`.
 
+## Known errors in the data
+
+Follow-up work on this study found errors in the topic data, inherited from the April 2026 extraction: some topics lack a proposal count that the Portal publishes, and some 2024 topics have a wrong number of retained proposals. They do not change what the paper shows. The data and code here are left as they are, so that they keep reproducing the published paper. A new version of the data, and possibly of the paper, will be published soon, together with new developments of this work.
+
 ## How to cite
 
 Please cite the paper above. To cite this package as well:
